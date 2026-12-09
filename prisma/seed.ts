@@ -71,10 +71,10 @@ const projects: ProjectSeed[] = [
         slug: "ai-image",
         category: "work",
         featured: false,
-        tags: ["Python", "Machine Learning", "scikit-learn"],
+        tags: ["Python", "PyTorch", "timm"],
         title: { th: "AI คัดกรองรูปภาพ", en: "AI Image Screening Model", zh: "AI 图片筛查模型" },
-        description: { th: "โมเดล Machine Learning (scikit-learn) ทำงานร่วมกับระบบรวมแชท ตรวจสอบรูปที่ลูกค้าส่งเข้ามาว่าเป็นภาพสวัสดีวันจันทร์ หรือภาพไม่เหมาะสม (NSFW) หรือไม่", en: "A machine-learning model (scikit-learn) that works with the omni-channel chat platform to classify incoming customer images — flagging greeting images and inappropriate (NSFW) content.", zh: "基于 scikit-learn 的机器学习模型，与全渠道聊天平台配合使用，自动识别客户发送的图片是否为问候图或不当（NSFW）内容。" },
-        role: { th: "เทรนโมเดลจำแนกรูปด้วย scikit-learn และเชื่อมผลลัพธ์เข้ากับระบบรวมแชท", en: "Trained the image classifier with scikit-learn and wired its results into the chat platform.", zh: "使用 scikit-learn 训练图片分类模型，并将结果接入聊天平台。" },
+        description: { th: "fine-tune โมเดล EfficientNet-B0 ด้วย PyTorch + timm แยกรูปที่ลูกค้าส่งเข้ามาในระบบรวมแชทเป็น 3 กลุ่ม: ภาพสวัสดี (GREETING), ภาพไม่เหมาะสม (NSFW) และอื่น ๆ (OTHER)", en: "A fine-tuned EfficientNet-B0 model (PyTorch + timm) that sorts images customers send into the omni-channel chat into 3 classes: greeting images (GREETING), inappropriate content (NSFW) and everything else (OTHER).", zh: "使用 PyTorch + timm 微调的 EfficientNet-B0 模型，将客户发送到全渠道聊天平台的图片分为 3 类：问候图（GREETING）、不当内容（NSFW）和其他（OTHER）。" },
+        role: { th: "นำโมเดล EfficientNet-B0 ที่เทรนมาแล้ว (pretrained) มา fine-tune ต่อด้วย PyTorch + timm ให้แยกได้ 3 คลาส และเชื่อมผลลัพธ์เข้ากับระบบรวมแชท", en: "Fine-tuned a pretrained EfficientNet-B0 with PyTorch + timm into a 3-class classifier and wired its results into the chat platform.", zh: "使用 PyTorch + timm 对预训练的 EfficientNet-B0 进行微调，实现 3 类分类，并将结果接入聊天平台。" },
     },
     {
         slug: "leave-manage-system",

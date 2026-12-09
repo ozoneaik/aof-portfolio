@@ -120,9 +120,9 @@ export const experience: {
                     zh: "报修与配件订购系统，约 20 家合作门店使用",
                 },
                 {
-                    th: "โมเดล AI คัดกรองรูปภาพ (scikit-learn) ทำงานร่วมกับระบบแชท",
-                    en: "AI image-screening model (scikit-learn) integrated with the chat platform",
-                    zh: "与聊天平台集成的 AI 图片筛查模型（scikit-learn）",
+                    th: "โมเดล AI คัดกรองรูปภาพ (fine-tune EfficientNet-B0 ด้วย PyTorch) แยกภาพสวัสดี / NSFW / อื่น ๆ ทำงานร่วมกับระบบแชท",
+                    en: "AI image classifier (fine-tuned EfficientNet-B0, PyTorch) sorting chat images into greeting / NSFW / other",
+                    zh: "与聊天平台集成的 AI 图片分类模型（基于 PyTorch 微调 EfficientNet-B0），区分问候图 / NSFW / 其他",
                 },
                 {
                     th: "ระบบคำนวณ Incentive QC สำหรับฝ่าย HR และระบบลงทะเบียนรับประกันสินค้า",
@@ -168,7 +168,7 @@ export const experience: {
 export const skills: { group: T; items: string[] }[] = [
     {
         group: { th: "ภาษา & Framework", en: "Languages & Frameworks", zh: "语言与框架" },
-        items: ["TypeScript", "JavaScript", "PHP", "Python", "Swift", "React", "Next.js", "Laravel", "Inertia", "Tailwind", "scikit-learn"],
+        items: ["TypeScript", "JavaScript", "PHP", "Python", "Swift", "React", "Next.js", "Laravel", "Inertia", "Tailwind", "PyTorch", "timm"],
     },
     {
         group: { th: "ฐานข้อมูล", en: "Databases", zh: "数据库" },
@@ -331,7 +331,7 @@ export const services: {
                 en: "Image screening models and Mac utility apps",
                 zh: "图片筛查模型与 Mac 工具应用",
             },
-            tags: "Python · scikit-learn · Swift",
+            tags: "Python · PyTorch · Swift",
         },
     ];
 
